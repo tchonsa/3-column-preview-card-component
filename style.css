@@ -1,0 +1,189 @@
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("./fonts/lexend-deca-v25-latin-300.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./fonts/lexend-deca-v25-latin-regular.woff2") format("woff2");
+}
+
+
+@font-face {
+  font-display: swap; 
+  font-family: 'Big Shoulders';
+  font-style: normal;
+  font-weight: 300;
+  src: url("./fonts/big-shoulders-v4-latin-300.woff2") format('woff2'); 
+}
+
+
+@font-face {
+  font-display: swap;
+  font-family: 'Big Shoulders';
+  font-style: normal;
+  font-weight: 700;
+  src: url("./fonts/big-shoulders-v4-latin-700.woff2") format('woff2'); 
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+}
+
+body {
+    background-color:  hsl(0, 0%, 95%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    max-width: 950px;
+    overflow: hidden;
+    
+}
+
+.container1 {
+    background-color: hsl(31, 77%, 52%);
+    padding: 50px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+   
+}
+
+.container2 {
+    background-color: hsl(184, 100%, 22%);
+    padding: 50px;
+   
+}
+
+.container3 {
+    background-color: hsl(179, 100%, 13%);
+    padding: 50px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+  
+}
+
+h1 {
+    color: hsl(0, 0%, 95%);
+  font-family: 'Big Shoulders';
+  font-weight: 300;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  }
+
+p {
+    color: hsla(0, 0%, 100%, 0.75);
+    font-size: 16px;
+    font-weight: 100;
+    font-family: "Montserrat";
+      line-height: 1.8;
+      
+  margin-bottom: 60px;
+}
+
+button {
+  background-color: hsl(0, 0%, 95%);
+  border: none;
+  border-radius: 30px;
+  padding: 12px 30px;
+  font-weight: 700;
+  font-family: "Montserrat", sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.container1 button {
+    color: hsl(31, 77%, 52%);
+}
+
+.container2 button {
+  color: hsl(184, 100%, 22%);
+}
+
+.container3 button {
+  color: hsl(179, 100%, 13%);
+}
+
+button:hover {
+  background: transparent;
+  border: 2px solid hsl(0, 0%, 95%);
+  color: hsl(0, 0%, 95%);
+}
+
+
+img {
+    height: 50;
+    width: 50px;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 1rem;
+  }
+
+  .container {
+    flex-direction: column;
+    align-items:center;
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .container1,
+  .container2,
+  .container3 {
+    border-radius: 0;
+    text-align:left;
+    width: 100%;
+  }
+
+  /* Fix rounded corners for stacked layout */
+  .container1 {
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+  }
+
+  .container3 {
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+  }
+
+  img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    font-family: 'Big Shoulders';
+  }
+
+  p {
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+    font-family: "Montserrat";
+    line-height: 1.8;
+  }
+
+  button {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
